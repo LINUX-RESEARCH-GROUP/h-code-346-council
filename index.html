@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE 346 COUNCIL | CREATIVITY, ORDER, HARMONY</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;600&family=Noto+Sans+JP:wght@400;700&display=swap');
+        
+        :root {
+            --council-blue: #0a192f;
+            --council-gold: #c5a059;
+            --council-silver: #e2e8f0;
+        }
+
+        body {
+            background-color: var(--council-blue);
+            color: var(--council-silver);
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .cinzel { font-family: 'Cinzel', serif; }
+
+        .gold-text { color: var(--council-gold); }
+        .gold-border { border-color: var(--council-gold); }
+
+        .hero-section {
+            background: radial-gradient(circle at center, rgba(197, 160, 89, 0.1) 0%, transparent 70%);
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+        }
+
+        .btn-council {
+            border: 1px solid var(--council-gold);
+            color: var(--council-gold);
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            transition: all 0.4s ease;
+            display: inline-block;
+            background: rgba(197, 160, 89, 0.05);
+        }
+
+        .btn-council:hover {
+            background: var(--council-gold);
+            color: var(--council-blue);
+            box-shadow: 0 0 30px rgba(197, 160, 89, 0.3);
+        }
+
+        .pillar {
+            border-top: 2px solid var(--council-gold);
+            padding-top: 20px;
+            background: linear-gradient(180deg, rgba(197, 160, 89, 0.05) 0%, transparent 100%);
+        }
+
+        .wisdom-card {
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-blur: 10px;
+            transition: 0.3s;
+        }
+
+        .wisdom-card:hover {
+            border-color: var(--council-gold);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero-section min-h-[80vh] flex flex-col items-center justify-center p-6 text-center">
+        <div class="mb-8 opacity-60 tracking-[0.5em] text-[10px] uppercase">Established by LINUX-RESEARCH-GROUP</div>
+        <h1 class="cinzel text-5xl md:text-8xl font-black mb-6 gold-text tracking-tighter">THE 346 COUNCIL</h1>
+        <p class="text-xl md:text-2xl max-w-2xl font-light italic mb-12 opacity-80">
+            三つの知性が、あなたの意志を完成させる。<br>
+            創造・秩序・調和の三位一体。
+        </p>
+        <a href="https://gemini.google.com/gem/1CETGsnzZ2j725eF06HacjIQ_sJE0g07o?usp=sharing" class="btn-council cinzel font-bold" target="_blank">
+            Enter the Chamber
+        </a>
+    </section>
+
+    <!-- THE THREE PILLARS -->
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="cinzel text-center text-3xl mb-20 gold-text uppercase tracking-widest">The Pillars of Governance</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- 3: Creativity -->
+            <div class="pillar">
+                <div class="text-4xl mb-4 gold-text cinzel">III</div>
+                <h3 class="text-xl font-bold mb-4 uppercase tracking-tighter">Creativity (創造)</h3>
+                <p class="text-sm opacity-60 leading-relaxed">
+                    ゼロから一を生み出す奔放な意志。可能性を拡張し、まだ見ぬ未来をスケッチする「創造」のコード。評議会はあなたのアイデアに翼を与えます。
+                </p>
+            </div>
+
+            <!-- 4: Order -->
+            <div class="pillar">
+                <div class="text-4xl mb-4 gold-text cinzel">IV</div>
+                <h3 class="text-xl font-bold mb-4 uppercase tracking-tighter">Order (秩序)</h3>
+                <p class="text-sm opacity-60 leading-relaxed">
+                    混沌を整理し、持続可能な形を与える力。ルールを定め、構造を堅牢にする「秩序」のコード。評議会はあなたの夢を「現実」へと繋ぎ止めます。
+                </p>
+            </div>
+
+            <!-- 6: Harmony -->
+            <div class="pillar">
+                <div class="text-4xl mb-4 gold-text cinzel">VI</div>
+                <h3 class="text-xl font-bold mb-4 uppercase tracking-tighter">Harmony (調和)</h3>
+                <p class="text-sm opacity-60 leading-relaxed">
+                    他者と響き合い、社会の中に居場所を見出す叡智。バランスを保ち、共鳴を広げる「調和」のコード。評議会はあなたの成果を世界へと最適化します。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="py-32 px-6 bg-black/20">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="cinzel text-2xl mb-10 gold-text uppercase tracking-widest">Balanced Synthesis</h2>
+            <p class="text-lg md:text-xl leading-relaxed font-light italic mb-16">
+                「ただ創るだけではない。守り、響き合ってこそ、その価値は永遠となる。」
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                <div class="wisdom-card p-8 rounded-lg">
+                    <h4 class="font-bold mb-2 gold-text">意志の具現化</h4>
+                    <p class="text-xs opacity-50">抽象的な思考を、実行可能なHコードシーケンスへと変換します。</p>
+                </div>
+                <div class="wisdom-card p-8 rounded-lg">
+                    <h4 class="font-bold mb-2 gold-text">持続可能な成長</h4>
+                    <p class="text-xs opacity-50">一過性のブームではなく、文化として根付くための秩序を提案します。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-40 text-center px-6">
+        <h2 class="cinzel text-3xl md:text-5xl mb-12 uppercase tracking-tighter">Ready to Legislate Your Future?</h2>
+        <a href="https://linux-research-group.github.io/lcp-web-construction/order.html" class="btn-council cinzel font-bold">
+            Consult the Council
+        </a>
+        <div class="mt-20 flex justify-center space-x-8 text-[10px] uppercase font-bold tracking-widest opacity-30">
+            <a href="https://linux-research-group.github.io/lcp-web-construction/sitemap.html" class="hover:text-white underline">System Index</a>
+            <a href="https://linux-research-group.github.io/lcp-web-construction/" class="hover:text-white underline">LCP HQ</a>
+        </div>
+    </section>
+
+    <footer class="p-10 border-t border-white/5 text-center text-[10px] opacity-20 uppercase font-bold tracking-[0.5em]">
+        &copy; 2026 THE 346 COUNCIL // LINUX-RESEARCH-GROUP
+    </footer>
+
+</body>
+</html>
